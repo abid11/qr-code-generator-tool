@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator — Free, No Expiration, No Sign-Up</title>
+    <meta
+      name="description"
+      content="Free static QR code generator with no expiration and no sign-up. Create URL, Text, Wi-Fi, Email, Phone, SMS, and vCard QR codes with custom colors, centered logo, and PNG/SVG export directly in your browser."
+    />
+    <meta
+      name="keywords"
+      content="qr code generator, free qr code generator, static qr code, qr code no expiration, wifi qr code generator, vcard qr code, svg qr code, qr code with logo"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://qr-code-generator-tool.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="QR Code Generator" />
+    <meta property="og:url" content="https://qr-code-generator-tool.vercel.app/" />
+    <meta property="og:title" content="QR Code Generator — Free, No Expiration, No Sign-Up" />
+    <meta
+      property="og:description"
+      content="Generate permanent static QR codes for URLs, Wi-Fi, Text, Email, Phone, SMS, and vCard contacts. Custom colors, contrast checks, centered logo, and crisp PNG/SVG downloads—100% client-side."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="QR Code Generator — Free, No Expiration, No Sign-Up" />
+    <meta
+      name="twitter:description"
+      content="Create free static QR codes with no expiration and no sign-up. Customize colors, error correction, quiet zone, and centered logos in your browser."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "QR Code Generator",
+        "url": "https://qr-code-generator-tool.vercel.app/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Free client-side static QR code generator with no expiration and no sign-up. Supports URL, Text, Wi-Fi, Email, Phone, SMS, and vCard payloads with custom colors, error correction, centered logo compositing, and PNG/SVG export.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Permanent static QR codes with zero expiration",
+          "URL, Text, Wi-Fi, Email, Phone, SMS, and vCard payload builders",
+          "Custom foreground and background colors with WCAG contrast warning",
+          "Adjustable export size (256px to 2048px), quiet-zone margin, and error correction L/M/Q/H",
+          "Centered logo upload composited into both PNG and SVG downloads",
+          "100% browser-side generation with no uploads or sign-up"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do QR codes created here ever expire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every code produced by QR Code Generator is a static QR code that embeds your destination URL, text, Wi-Fi credentials, or contact card directly inside the black-and-white matrix. There are no redirect servers, scan caps, or subscription expirations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data or uploaded logo sent to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. QR encoding, contrast checks, logo compositing, and PNG/SVG downloads all happen strictly inside your browser tab using client-side JavaScript. Nothing is uploaded, logged, or stored on any server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I download PNG or SVG?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose PNG (256px to 2048px) for websites, slide decks, email signatures, and quick sharing. Choose SVG for business cards, posters, menus, packaging, and any print job because vector paths stay razor-sharp at every size."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which error correction level should I choose when adding a logo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use level H (30% recovery) whenever you place a centered logo over a QR code. Higher error correction adds redundant data modules so smartphone cameras still decode the QR code reliably around the logo cutout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my custom colored QR code fail to scan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "QR scanners rely on strong contrast between dark modules and a lighter background, plus a clear quiet-zone margin around the edge. Keep foreground colors much darker than the background, watch for our contrast warning indicator, and avoid inverting light modules on a dark background."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this QR Code Generator free for commercial use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can create, download, and print unlimited static QR codes for personal or commercial use with no sign-up, no watermarks, and no licensing fees."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FBFBFD] text-[#0A0C10] antialiased selection:bg-blue-100 selection:text-[#0044CC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+# ads.txt placeholder for QR Code Generator
+# Add your verified Google AdSense publisher entry below once approved.
+# Example format (uncomment and replace with your own publisher ID):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

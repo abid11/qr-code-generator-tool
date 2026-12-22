@@ -1,0 +1,6 @@
+{
+  "name": "QR Code Generator",
+  "description": "Free static QR code generator with no expiration and no sign-up. Create URL, Text, Wi-Fi, Email, Phone, SMS, and vCard QR codes with custom colors, logo upload, and PNG/SVG downloads directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
